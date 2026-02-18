@@ -1,0 +1,26 @@
+{
+    "system": {
+        "mode": "SIMULATION",
+        "log_level": "DEBUG",
+        "log_dir": "logs_sim"
+    },
+    "adsb_in": {
+        "receiver_type": "dump1090",
+        "dump1090_host": "127.0.0.1",
+        "dump1090_port": 30003,
+        "max_range_km": 500,
+        "max_traffic_age_sec": 60
+    },
+    "adsb_out": {
+        "enabled": true,
+        "test_mode": true,
+        "icao_id": "DEADBEEF",
+        "callsign": "SIMTEST"
+    },
+    "mavlink": {
+        "connection_string": "udp:127.0.0.1:14550",
+        "baudrate": 57600,
+        "source_system": 1,
+        "source_component": 156
+    }
+}

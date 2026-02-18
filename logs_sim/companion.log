@@ -1,0 +1,192 @@
+<<<<<<< HEAD
+2026-02-10 16:46:05,535 - Main - INFO - Starting ADS-B Companion System...
+2026-02-10 16:46:58,644 - Main - INFO - Keyboard Interrupt.
+2026-02-10 16:46:58,645 - Main - INFO - Cleaning up...
+2026-02-10 16:46:58,645 - Main - INFO - Shutdown complete.
+2026-02-10 16:47:00,449 - root - INFO - Starting ADS-B Companion System...
+2026-02-10 16:47:00,450 - AdsbSimulator - INFO - Starting ADS-B Out Simulation. Target: 127.0.0.1:30002
+2026-02-10 16:47:00,450 - AdsbReceiver - INFO - Connecting to dump1090 at 127.0.0.1:30003
+2026-02-10 16:47:00,451 - MavlinkInterface - INFO - Connecting to MAVLink: udp:127.0.0.1:14550 @ 57600
+2026-02-10 16:47:00,452 - MavlinkInterface - INFO - Waiting for heartbeat...
+=======
+2026-02-10 16:46:05,535 - Main - INFO - Starting ADS-B Companion System...
+2026-02-10 16:46:58,644 - Main - INFO - Keyboard Interrupt.
+2026-02-10 16:46:58,645 - Main - INFO - Cleaning up...
+2026-02-10 16:46:58,645 - Main - INFO - Shutdown complete.
+2026-02-10 16:47:00,449 - root - INFO - Starting ADS-B Companion System...
+2026-02-10 16:47:00,450 - AdsbSimulator - INFO - Starting ADS-B Out Simulation. Target: 127.0.0.1:30002
+2026-02-10 16:47:00,450 - AdsbReceiver - INFO - Connecting to dump1090 at 127.0.0.1:30003
+2026-02-10 16:47:00,451 - MavlinkInterface - INFO - Connecting to MAVLink: udp:127.0.0.1:14550 @ 57600
+2026-02-10 16:47:00,452 - MavlinkInterface - INFO - Waiting for heartbeat...
+>>>>>>> origin/main
+2026-02-18 10:58:48,802 - root - INFO - Starting ADS-B Companion System...
+2026-02-18 10:58:48,803 - AdsbSimulator - INFO - Starting ADS-B Out Simulation. Target: 127.0.0.1:30002
+2026-02-18 10:58:48,803 - root - INFO - Running in SIMULATION mode -> Starting internal Traffic Generator
+2026-02-18 10:58:48,804 - AdsbReceiver - INFO - Connecting to dump1090 at 127.0.0.1:30003
+2026-02-18 10:58:48,804 - MavlinkInterface - INFO - Connecting to MAVLink: udp:127.0.0.1:14550 @ 57600
+2026-02-18 10:58:48,805 - MavlinkInterface - INFO - Waiting for heartbeat...
+2026-02-18 10:59:55,530 - root - INFO - Keyboard Interrupt.
+2026-02-18 10:59:55,530 - root - INFO - Cleaning up...
+2026-02-18 10:59:55,531 - asyncio - ERROR - unhandled exception during asyncio.run() shutdown
+task: <Task finished name='Task-1' coro=<main() done, defined at F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\main.py:16> exception=AttributeError("'RfTransmitter' object has no attribute 'sdr'")>
+Traceback (most recent call last):
+  File "F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\main.py", line 97, in main
+    await asyncio.gather(*tasks)
+  File "C:\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\asyncio\base_events.py", line 2050, in _run_once
+    handle._run()
+    ~~~~~~~~~~~^^
+  File "C:\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\companion\mavlink\link.py", line 35, in run
+    self.master.wait_heartbeat()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Aditya Mulay\AppData\Roaming\Python\Python313\site-packages\pymavlink\mavutil.py", line 541, in wait_heartbeat
+    return self.recv_match(type='HEARTBEAT', blocking=blocking, timeout=timeout)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aditya Mulay\AppData\Roaming\Python\Python313\site-packages\pymavlink\mavutil.py", line 508, in recv_match
+    self.select(0.05)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\Aditya Mulay\AppData\Roaming\Python\Python313\site-packages\pymavlink\mavutil.py", line 326, in select
+    (rin, win, xin) = select.select([self.fd], [], [], timeout)
+                      ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\asyncio\runners.py", line 157, in _on_sigint
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\main.py", line 104, in main
+    adsb_simulator.close()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\companion\adsb_out\simulator.py", line 83, in close
+    self.transmitter.close()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\companion\adsb_out\transmitter.py", line 122, in close
+    if self.sdr and self.tx_stream:
+       ^^^^^^^^
+AttributeError: 'RfTransmitter' object has no attribute 'sdr'
+2026-02-18 11:01:20,307 - root - INFO - Starting ADS-B Companion System...
+2026-02-18 11:01:20,308 - AdsbSimulator - INFO - Starting ADS-B Out Simulation. Target: 127.0.0.1:30002
+2026-02-18 11:01:20,308 - root - INFO - Running in SIMULATION mode -> Starting internal Traffic Generator
+2026-02-18 11:01:20,309 - AdsbReceiver - INFO - Connecting to dump1090 at 127.0.0.1:30003
+2026-02-18 11:01:20,309 - MavlinkInterface - INFO - Connecting to MAVLink: udp:127.0.0.1:14550 @ 57600
+2026-02-18 11:01:20,310 - MavlinkInterface - INFO - Waiting for heartbeat...
+2026-02-18 11:01:55,679 - root - INFO - Starting ADS-B Companion System...
+2026-02-18 11:01:55,679 - AdsbSimulator - INFO - Starting ADS-B Out Simulation. Target: 127.0.0.1:30002
+2026-02-18 11:01:55,679 - root - INFO - Running in SIMULATION mode -> Starting internal Traffic Generator
+2026-02-18 11:01:55,680 - AdsbReceiver - INFO - Connecting to dump1090 at 127.0.0.1:30003
+2026-02-18 11:01:55,680 - MavlinkInterface - INFO - Connecting to MAVLink: udp:127.0.0.1:14550 @ 57600
+2026-02-18 11:01:55,681 - MavlinkInterface - INFO - Waiting for heartbeat...
+2026-02-18 11:04:27,343 - root - INFO - Keyboard Interrupt.
+2026-02-18 11:04:27,344 - root - INFO - Cleaning up...
+2026-02-18 11:04:27,345 - asyncio - ERROR - unhandled exception during asyncio.run() shutdown
+task: <Task finished name='Task-1' coro=<main() done, defined at F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\main.py:16> exception=AttributeError("'RfTransmitter' object has no attribute 'sdr'")>
+Traceback (most recent call last):
+  File "F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\main.py", line 97, in main
+    await asyncio.gather(*tasks)
+  File "C:\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\asyncio\base_events.py", line 2050, in _run_once
+    handle._run()
+    ~~~~~~~~~~~^^
+  File "C:\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\companion\mavlink\link.py", line 35, in run
+    self.master.wait_heartbeat()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Aditya Mulay\AppData\Roaming\Python\Python313\site-packages\pymavlink\mavutil.py", line 541, in wait_heartbeat
+    return self.recv_match(type='HEARTBEAT', blocking=blocking, timeout=timeout)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Aditya Mulay\AppData\Roaming\Python\Python313\site-packages\pymavlink\mavutil.py", line 508, in recv_match
+    self.select(0.05)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\Aditya Mulay\AppData\Roaming\Python\Python313\site-packages\pymavlink\mavutil.py", line 326, in select
+    (rin, win, xin) = select.select([self.fd], [], [], timeout)
+                      ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\asyncio\runners.py", line 157, in _on_sigint
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\main.py", line 104, in main
+    adsb_simulator.close()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\companion\adsb_out\simulator.py", line 83, in close
+    self.transmitter.close()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "F:\Cerebrospark\ADS-B-System-main\ADS-B-System-main\companion\adsb_out\transmitter.py", line 122, in close
+    if self.sdr and self.tx_stream:
+       ^^^^^^^^
+AttributeError: 'RfTransmitter' object has no attribute 'sdr'
+2026-02-18 12:40:31,362 - root - INFO - Starting ADS-B Companion System...
+2026-02-18 12:40:31,362 - AdsbSimulator - INFO - Starting ADS-B Out Simulation. Target: 127.0.0.1:30002
+2026-02-18 12:40:31,362 - root - INFO - Running in SIMULATION mode -> Starting internal Traffic Generator
+2026-02-18 12:40:31,364 - AdsbReceiver - INFO - Connecting to dump1090 at 127.0.0.1:30003
+2026-02-18 12:40:31,364 - MavlinkInterface - INFO - Connecting to MAVLink: udp:127.0.0.1:14550 @ 57600
+2026-02-18 12:40:31,365 - MavlinkInterface - INFO - Waiting for heartbeat...
+2026-02-18 12:50:59,373 - root - INFO - Keyboard Interrupt.
+2026-02-18 12:50:59,375 - root - INFO - Cleaning up...
+2026-02-18 12:50:59,375 - asyncio - ERROR - unhandled exception during asyncio.run() shutdown
+task: <Task finished name='Task-1' coro=<main() done, defined at C:\Users\user\Desktop\ADS-B-System-main\ADS-B-System-main\ADS-B-System-main\main.py:16> exception=AttributeError("'RfTransmitter' object has no attribute 'sdr'")>
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\ADS-B-System-main\ADS-B-System-main\ADS-B-System-main\main.py", line 97, in main
+    await asyncio.gather(*tasks)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 636, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py", line 321, in run_forever
+    super().run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 603, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 1909, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\Desktop\ADS-B-System-main\ADS-B-System-main\ADS-B-System-main\companion\mavlink\link.py", line 35, in run
+    self.master.wait_heartbeat()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\pymavlink\mavutil.py", line 557, in wait_heartbeat
+    return self.recv_match(type='HEARTBEAT', blocking=blocking, timeout=timeout)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\pymavlink\mavutil.py", line 524, in recv_match
+    self.select(0.05)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python310\lib\site-packages\pymavlink\mavutil.py", line 346, in select
+    (rin, win, xin) = select.select([self.fd], [], [], timeout)
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\ADS-B-System-main\ADS-B-System-main\ADS-B-System-main\main.py", line 104, in main
+    adsb_simulator.close()
+  File "C:\Users\user\Desktop\ADS-B-System-main\ADS-B-System-main\ADS-B-System-main\companion\adsb_out\simulator.py", line 83, in close
+    self.transmitter.close()
+  File "C:\Users\user\Desktop\ADS-B-System-main\ADS-B-System-main\ADS-B-System-main\companion\adsb_out\transmitter.py", line 122, in close
+    if self.sdr and self.tx_stream:
+AttributeError: 'RfTransmitter' object has no attribute 'sdr'

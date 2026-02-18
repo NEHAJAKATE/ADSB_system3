@@ -1,0 +1,22 @@
+2026-02-18 12:53:26,164 - root - INFO - Starting PyBullet ADS-B Simulation with 6 drones
+2026-02-18 12:53:27,896 - root - INFO - Drone 0: DRONE1 (ICAO: A00001)
+2026-02-18 12:53:27,898 - root - INFO - Drone 1: DRONE2 (ICAO: A00002)
+2026-02-18 12:53:27,898 - root - INFO - Drone 2: DRONE3 (ICAO: A00003)
+2026-02-18 12:53:27,900 - root - INFO - Drone 3: DRONE4 (ICAO: A00004)
+2026-02-18 12:53:27,901 - root - INFO - Drone 4: DRONE5 (ICAO: A00005)
+2026-02-18 12:53:27,903 - root - INFO - Drone 5: DRONE6 (ICAO: A00006)
+2026-02-18 12:53:27,903 - AdsbReceiver - INFO - Connecting to dump1090 at 127.0.0.1:30003
+2026-02-18 12:53:27,906 - MavlinkInterface - INFO - Connecting to MAVLink: udp:127.0.0.1:14550 @ 57600
+2026-02-18 12:53:27,908 - MavlinkInterface - INFO - Waiting for heartbeat...
+2026-02-18 12:55:15,750 - root - INFO - Shutting down...
+2026-02-18 14:11:17,174 - root - INFO - Starting PyBullet ADS-B Simulation with 6 drones
+2026-02-18 14:11:17,558 - root - INFO - Drone 0: DRONE1 (ICAO: A00001)
+2026-02-18 14:11:17,560 - root - INFO - Drone 1: DRONE2 (ICAO: A00002)
+2026-02-18 14:11:17,562 - root - INFO - Drone 2: DRONE3 (ICAO: A00003)
+2026-02-18 14:11:17,563 - root - INFO - Drone 3: DRONE4 (ICAO: A00004)
+2026-02-18 14:11:17,565 - root - INFO - Drone 4: DRONE5 (ICAO: A00005)
+2026-02-18 14:11:17,566 - root - INFO - Drone 5: DRONE6 (ICAO: A00006)
+2026-02-18 14:11:17,568 - AdsbReceiver - INFO - Connecting to dump1090 at 127.0.0.1:30003
+2026-02-18 14:11:17,570 - MavlinkInterface - INFO - Connecting to MAVLink: udp:127.0.0.1:14550 @ 57600
+2026-02-18 14:11:17,572 - MavlinkInterface - INFO - Waiting for heartbeat...
+2026-02-18 14:40:41,469 - root - INFO - Shutting down...

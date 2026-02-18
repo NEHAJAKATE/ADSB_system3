@@ -1,0 +1,34 @@
+{
+    "system": {
+        "mode": "SIMULATION",
+        "log_level": "INFO",
+        "log_dir": "logs"
+    },
+    "adsb_in": {
+        "receiver_type": "dump1090",
+        "dump1090_host": "localhost",
+        "dump1090_port": 30003,
+        "max_range_km": 50,
+        "max_traffic_age_sec": 60
+    },
+    "adsb_out": {
+        "enabled": true,
+        "test_mode": true,
+        "icao_id": "DEADBEEF",
+        "callsign": "TESTUR"
+    },
+    "rf_out": {
+        "enabled": true,
+        "driver": "soapysdr",
+        "device_args": "driver=lime",
+        "frequency": 1090000000,
+        "gain": 40,
+        "sample_rate": 2000000
+    },
+    "mavlink": {
+        "connection_string": "/dev/ttyAMA0",
+        "baudrate": 57600,
+        "source_system": 1,
+        "source_component": 156
+    }
+}
